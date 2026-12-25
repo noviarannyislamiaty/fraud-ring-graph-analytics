@@ -1,0 +1,126 @@
+{
+  "ring_key": "RING-039",
+  "client": "Paloma Pay (fictional)",
+  "community": "C00011",
+  "size": 5,
+  "ring_score": 0.3849,
+  "priority": "MEDIUM",
+  "why_flagged": [
+    "5/5 members: forwards most inflows within 6 hours (mule pattern)",
+    "1/5 members: part of a 3+ hop transfer cycle with large volume",
+    "shared identifiers inside the ring: ip x1",
+    "12 transfers between members totalling 3,050.10"
+  ],
+  "rule_hits": {
+    "RAPID_PASS_THROUGH": 5,
+    "CIRCULAR_FLOW": 1
+  },
+  "top_feature_deviations": [
+    {
+      "feature": "fast_forward_frac",
+      "ring_median": 1.0,
+      "population_median": 0.0,
+      "robust_z": 5.23
+    },
+    {
+      "feature": "pagerank",
+      "ring_median": 3.255,
+      "population_median": 0.316,
+      "robust_z": 5.21
+    },
+    {
+      "feature": "amt_out",
+      "ring_median": 776.26,
+      "population_median": 137.69,
+      "robust_z": 2.9
+    },
+    {
+      "feature": "triangles",
+      "ring_median": 1.0,
+      "population_median": 0.0,
+      "robust_z": 0.5
+    }
+  ],
+  "shared_identifiers": [
+    {
+      "id_type": "ip",
+      "value_masked": "ip_0***11aa",
+      "n_accounts": 2,
+      "accounts": [
+        "A03123",
+        "A03125"
+      ]
+    }
+  ],
+  "internal_transfers": {
+    "count": 12,
+    "total_amount": 3050.1,
+    "first_ts": "2026-07-23 08:57:20.906315164",
+    "last_ts": "2026-08-18 01:53:48.721776833"
+  },
+  "cycles": [],
+  "signup_spread_days": 17.08,
+  "members": [
+    {
+      "account_id": "A03124",
+      "hybrid_score": 0.5174,
+      "model_score": 0.729,
+      "rule_score": 0.2,
+      "split": "test",
+      "signup_date": "2026-07-04",
+      "rules_fired": [
+        "RAPID_PASS_THROUGH"
+      ]
+    },
+    {
+      "account_id": "A03126",
+      "hybrid_score": 0.4737,
+      "model_score": 0.6561,
+      "rule_score": 0.2,
+      "split": "test",
+      "signup_date": "2026-06-18",
+      "rules_fired": [
+        "RAPID_PASS_THROUGH"
+      ]
+    },
+    {
+      "account_id": "A03123",
+      "hybrid_score": 0.4146,
+      "model_score": 0.4577,
+      "rule_score": 0.35,
+      "split": "test",
+      "signup_date": "2026-06-30",
+      "rules_fired": [
+        "RAPID_PASS_THROUGH",
+        "CIRCULAR_FLOW"
+      ]
+    },
+    {
+      "account_id": "A03127",
+      "hybrid_score": 0.3428,
+      "model_score": 0.438,
+      "rule_score": 0.2,
+      "split": "test",
+      "signup_date": "2026-06-20",
+      "rules_fired": [
+        "RAPID_PASS_THROUGH"
+      ]
+    },
+    {
+      "account_id": "A03125",
+      "hybrid_score": 0.1762,
+      "model_score": 0.1603,
+      "rule_score": 0.2,
+      "split": "test",
+      "signup_date": "2026-07-05",
+      "rules_fired": [
+        "RAPID_PASS_THROUGH"
+      ]
+    }
+  ],
+  "demo_ground_truth": {
+    "fraud_fraction": 1.0,
+    "dominant_true_ring": "R021",
+    "note": "ground truth exists only because the data is synthetic; not available in production"
+  }
+}

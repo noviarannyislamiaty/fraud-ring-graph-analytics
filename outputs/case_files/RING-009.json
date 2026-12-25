@@ -1,0 +1,280 @@
+{
+  "ring_key": "RING-009",
+  "client": "Paloma Pay (fictional)",
+  "community": "C00071",
+  "size": 8,
+  "ring_score": 0.8327,
+  "priority": "HIGH",
+  "why_flagged": [
+    "8/8 members: shares 2+ identifier types with 2+ accounts",
+    "8/8 members: card fingerprint used by another account",
+    "8/8 members: 3+ linked accounts opened within 7 days",
+    "7/8 members: phone number used by another account",
+    "4/8 members: device ID shared with 2+ other accounts",
+    "shared identifiers inside the ring: address x2, card x1, device x2, ip x1, phone x3",
+    "10 transfers between members totalling 682.43",
+    "all members opened within 4.6 days"
+  ],
+  "rule_hits": {
+    "MULTI_ID_OVERLAP": 8,
+    "SHARED_CARD": 8,
+    "SIGNUP_BURST": 8,
+    "SHARED_PHONE": 7,
+    "SHARED_DEVICE": 4
+  },
+  "top_feature_deviations": [
+    {
+      "feature": "triangles",
+      "ring_median": 21.0,
+      "population_median": 0.0,
+      "robust_z": 10.5
+    },
+    {
+      "feature": "nbr_signup_within_7d",
+      "ring_median": 7.0,
+      "population_median": 0.0,
+      "robust_z": 7.1
+    },
+    {
+      "feature": "multi_type_neighbors",
+      "ring_median": 6.0,
+      "population_median": 0.0,
+      "robust_z": 3.0
+    },
+    {
+      "feature": "share_device",
+      "ring_median": 2.0,
+      "population_median": 0.0,
+      "robust_z": 2.36
+    }
+  ],
+  "shared_identifiers": [
+    {
+      "id_type": "card",
+      "value_masked": "car_***621a",
+      "n_accounts": 8,
+      "accounts": [
+        "A03038",
+        "A03039",
+        "A03040",
+        "A03041",
+        "A03042",
+        "A03043",
+        "A03044",
+        "A03045"
+      ]
+    },
+    {
+      "id_type": "address",
+      "value_masked": "add_***ed76",
+      "n_accounts": 5,
+      "accounts": [
+        "A03038",
+        "A03040",
+        "A03041",
+        "A03043",
+        "A03045"
+      ]
+    },
+    {
+      "id_type": "ip",
+      "value_masked": "ip_0***1f1b",
+      "n_accounts": 5,
+      "accounts": [
+        "A03041",
+        "A03042",
+        "A03043",
+        "A03044",
+        "A03045"
+      ]
+    },
+    {
+      "id_type": "device",
+      "value_masked": "dev_***d331",
+      "n_accounts": 4,
+      "accounts": [
+        "A03038",
+        "A03039",
+        "A03040",
+        "A03044"
+      ]
+    },
+    {
+      "id_type": "address",
+      "value_masked": "add_***6727",
+      "n_accounts": 3,
+      "accounts": [
+        "A03039",
+        "A03042",
+        "A03044"
+      ]
+    },
+    {
+      "id_type": "phone",
+      "value_masked": "pho_***6e5c",
+      "n_accounts": 3,
+      "accounts": [
+        "A03038",
+        "A03041",
+        "A03045"
+      ]
+    },
+    {
+      "id_type": "device",
+      "value_masked": "dev_***b9f5",
+      "n_accounts": 2,
+      "accounts": [
+        "A03043",
+        "A03045"
+      ]
+    },
+    {
+      "id_type": "phone",
+      "value_masked": "pho_***e80d",
+      "n_accounts": 2,
+      "accounts": [
+        "A03039",
+        "A03043"
+      ]
+    },
+    {
+      "id_type": "phone",
+      "value_masked": "pho_***f4ab",
+      "n_accounts": 2,
+      "accounts": [
+        "A03042",
+        "A03044"
+      ]
+    }
+  ],
+  "internal_transfers": {
+    "count": 10,
+    "total_amount": 682.43,
+    "first_ts": "2026-08-16 15:14:02.464251631",
+    "last_ts": "2026-09-12 18:37:05.764328165"
+  },
+  "cycles": [],
+  "signup_spread_days": 4.59,
+  "members": [
+    {
+      "account_id": "A03044",
+      "hybrid_score": 0.8784,
+      "model_score": 0.9973,
+      "rule_score": 0.7,
+      "split": "test",
+      "signup_date": "2026-08-07",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03038",
+      "hybrid_score": 0.8779,
+      "model_score": 0.9965,
+      "rule_score": 0.7,
+      "split": "test",
+      "signup_date": "2026-08-08",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03039",
+      "hybrid_score": 0.8778,
+      "model_score": 0.9963,
+      "rule_score": 0.7,
+      "split": "test",
+      "signup_date": "2026-08-09",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03040",
+      "hybrid_score": 0.8367,
+      "model_score": 0.9945,
+      "rule_score": 0.6,
+      "split": "test",
+      "signup_date": "2026-08-08",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD"
+      ]
+    },
+    {
+      "account_id": "A03045",
+      "hybrid_score": 0.7985,
+      "model_score": 0.9975,
+      "rule_score": 0.5,
+      "split": "test",
+      "signup_date": "2026-08-08",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03042",
+      "hybrid_score": 0.7982,
+      "model_score": 0.9969,
+      "rule_score": 0.5,
+      "split": "test",
+      "signup_date": "2026-08-12",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03041",
+      "hybrid_score": 0.7973,
+      "model_score": 0.9954,
+      "rule_score": 0.5,
+      "split": "test",
+      "signup_date": "2026-08-12",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03043",
+      "hybrid_score": 0.7972,
+      "model_score": 0.9953,
+      "rule_score": 0.5,
+      "split": "test",
+      "signup_date": "2026-08-11",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    }
+  ],
+  "demo_ground_truth": {
+    "fraud_fraction": 1.0,
+    "dominant_true_ring": "R008",
+    "note": "ground truth exists only because the data is synthetic; not available in production"
+  }
+}

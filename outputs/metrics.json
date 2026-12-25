@@ -1,0 +1,156 @@
+{
+  "dataset": {
+    "accounts": 3257,
+    "fraud_accounts": 257,
+    "true_rings": 44,
+    "identifier_links": 18702,
+    "transfers": 11433,
+    "pruned_hub_identifiers": 25
+  },
+  "graph": {
+    "identity_edges": 1633,
+    "transfer_edges": 10635,
+    "identity_components": 2368,
+    "louvain_communities": 94,
+    "louvain_modularity": 0.678174195707026,
+    "split_groups": 94,
+    "directed_cycles_3plus": 1672
+  },
+  "split": {
+    "train_accounts": 2269,
+    "test_accounts": 988,
+    "test_fraud_accounts": 108,
+    "true_rings_spanning_train_and_test": 0
+  },
+  "hybrid_threshold": 0.22950058880874613,
+  "candidate_threshold": 0.11475029440437307,
+  "account_level_test": {
+    "rule": {
+      "precision": 0.4492753623188406,
+      "recall": 0.5740740740740741,
+      "f1": 0.5040650406504065,
+      "pr_auc": 0.596587826683466,
+      "roc_auc": 0.8671769781144782,
+      "n": 988,
+      "n_positive": 108,
+      "n_flagged": 138
+    },
+    "logreg": {
+      "precision": 0.9902912621359223,
+      "recall": 0.9444444444444444,
+      "f1": 0.966824644549763,
+      "pr_auc": 0.9883235607254397,
+      "roc_auc": 0.9976746632996633,
+      "n": 988,
+      "n_positive": 108,
+      "n_flagged": 103
+    },
+    "hgb": {
+      "precision": 1.0,
+      "recall": 0.8611111111111112,
+      "f1": 0.9253731343283582,
+      "pr_auc": 0.9956403323720074,
+      "roc_auc": 0.9994107744107743,
+      "n": 988,
+      "n_positive": 108,
+      "n_flagged": 93
+    },
+    "hybrid": {
+      "precision": 0.99,
+      "recall": 0.9166666666666666,
+      "f1": 0.9519230769230769,
+      "pr_auc": 0.9584104385897929,
+      "roc_auc": 0.9810395622895621,
+      "n": 988,
+      "n_positive": 108,
+      "n_flagged": 100
+    }
+  },
+  "account_recall_by_ring_type_test": {
+    "bust_out": 0.7142857142857143,
+    "circular": 0.9545454545454546,
+    "mule_chain": 0.8666666666666667,
+    "synthetic_identity": 1.0
+  },
+  "ring_level_test": {
+    "n_candidates": 33,
+    "n_flagged": 17,
+    "candidate_precision": 1.0,
+    "n_true_rings": 17,
+    "true_ring_recall": 1.0,
+    "ring_pr_auc": 1.0,
+    "recall_by_type": {
+      "bust_out": 1.0,
+      "circular": 1.0,
+      "mule_chain": 1.0,
+      "synthetic_identity": 1.0
+    }
+  },
+  "ring_level_all_oof": {
+    "n_candidates": 97,
+    "n_flagged": 41,
+    "candidate_precision": 1.0,
+    "n_true_rings": 44,
+    "true_ring_recall": 0.9545454545454546,
+    "ring_pr_auc": 1.0,
+    "recall_by_type": {
+      "bust_out": 1.0,
+      "circular": 0.9,
+      "mule_chain": 0.9166666666666666,
+      "synthetic_identity": 1.0
+    }
+  },
+  "pr_auc_plot": {
+    "hgb": 0.9956403323720074,
+    "hybrid": 0.9584104385897929,
+    "logreg": 0.9883235607254397,
+    "rule": 0.596587826683466,
+    "ring": 1.0
+  },
+  "network_plot_rings": [
+    "RING-001",
+    "RING-017",
+    "RING-013",
+    "RING-020"
+  ],
+  "top_features": [
+    "nbr_signup_spread_days",
+    "amt_in",
+    "uniq_counterparties",
+    "fast_forward_frac",
+    "max_gap_days"
+  ],
+  "case_files_written": 41,
+  "runtime_seconds": 9.2,
+  "generator_config": {
+    "seed": 42,
+    "n_legit": 3000,
+    "n_rings_per_type": {
+      "synthetic_identity": 12,
+      "mule_chain": 12,
+      "circular": 10,
+      "bust_out": 10
+    },
+    "days": 120,
+    "household_frac": 0.35,
+    "shared_ip_hubs": null,
+    "legit_tx_mean": 3.0,
+    "legit_cycle_pairs": 60,
+    "legit_agents": 60,
+    "legit_dormant_bursts": 80,
+    "legit_tight_groups": 25
+  },
+  "pipeline_config": {
+    "seed": 42,
+    "hub_max_accounts": 12,
+    "identity_edge_weight": 3.0,
+    "transfer_edge_weight": 1.0,
+    "louvain_resolution": 1.0,
+    "cycle_max_len": 7,
+    "min_ring_size": 3,
+    "test_size": 0.3,
+    "ring_fraud_majority": 0.5,
+    "hybrid_rule_weight": 0.4,
+    "top_case_files": 50
+  }
+}

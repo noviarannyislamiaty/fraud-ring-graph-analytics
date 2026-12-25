@@ -1,0 +1,175 @@
+{
+  "ring_key": "RING-012",
+  "client": "Paloma Pay (fictional)",
+  "community": "C00042",
+  "size": 4,
+  "ring_score": 0.7499,
+  "priority": "HIGH",
+  "why_flagged": [
+    "4/4 members: shares 2+ identifier types with 2+ accounts",
+    "4/4 members: phone number used by another account",
+    "3/4 members: card fingerprint used by another account",
+    "2/4 members: 3+ linked accounts opened within 7 days",
+    "shared identifiers inside the ring: address x1, card x1, device x1, ip x1, phone x2",
+    "4 transfers between members totalling 237.56",
+    "all members opened within 4.8 days"
+  ],
+  "rule_hits": {
+    "MULTI_ID_OVERLAP": 4,
+    "SHARED_PHONE": 4,
+    "SHARED_CARD": 3,
+    "SIGNUP_BURST": 2
+  },
+  "top_feature_deviations": [
+    {
+      "feature": "nbr_signup_within_7d",
+      "ring_median": 2.5,
+      "population_median": 0.0,
+      "robust_z": 2.54
+    },
+    {
+      "feature": "multi_type_neighbors",
+      "ring_median": 2.5,
+      "population_median": 0.0,
+      "robust_z": 1.25
+    },
+    {
+      "feature": "triangles",
+      "ring_median": 1.5,
+      "population_median": 0.0,
+      "robust_z": 0.75
+    },
+    {
+      "feature": "share_device",
+      "ring_median": 0.5,
+      "population_median": 0.0,
+      "robust_z": 0.59
+    }
+  ],
+  "shared_identifiers": [
+    {
+      "id_type": "address",
+      "value_masked": "add_***8063",
+      "n_accounts": 3,
+      "accounts": [
+        "A03030",
+        "A03032",
+        "A03033"
+      ]
+    },
+    {
+      "id_type": "card",
+      "value_masked": "car_***01a5",
+      "n_accounts": 3,
+      "accounts": [
+        "A03030",
+        "A03031",
+        "A03033"
+      ]
+    },
+    {
+      "id_type": "device",
+      "value_masked": "dev_***ec6d",
+      "n_accounts": 2,
+      "accounts": [
+        "A03030",
+        "A03031"
+      ]
+    },
+    {
+      "id_type": "ip",
+      "value_masked": "ip_0***3857",
+      "n_accounts": 2,
+      "accounts": [
+        "A03032",
+        "A03033"
+      ]
+    },
+    {
+      "id_type": "phone",
+      "value_masked": "pho_***0de7",
+      "n_accounts": 2,
+      "accounts": [
+        "A03031",
+        "A03033"
+      ]
+    },
+    {
+      "id_type": "phone",
+      "value_masked": "pho_***9436",
+      "n_accounts": 2,
+      "accounts": [
+        "A03030",
+        "A03032"
+      ]
+    }
+  ],
+  "internal_transfers": {
+    "count": 4,
+    "total_amount": 237.56,
+    "first_ts": "2026-07-21 02:03:09.873610363",
+    "last_ts": "2026-08-21 12:37:08.058402363"
+  },
+  "cycles": [],
+  "signup_spread_days": 4.79,
+  "members": [
+    {
+      "account_id": "A03030",
+      "hybrid_score": 0.7986,
+      "model_score": 0.9976,
+      "rule_score": 0.5,
+      "split": "train",
+      "signup_date": "2026-07-16",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03033",
+      "hybrid_score": 0.7695,
+      "model_score": 0.9491,
+      "rule_score": 0.5,
+      "split": "train",
+      "signup_date": "2026-07-14",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03031",
+      "hybrid_score": 0.7365,
+      "model_score": 0.9942,
+      "rule_score": 0.35,
+      "split": "train",
+      "signup_date": "2026-07-17",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03032",
+      "hybrid_score": 0.6952,
+      "model_score": 0.992,
+      "rule_score": 0.25,
+      "split": "train",
+      "signup_date": "2026-07-12",
+      "rules_fired": [
+        "MULTI_ID_OVERLAP",
+        "SHARED_PHONE"
+      ]
+    }
+  ],
+  "demo_ground_truth": {
+    "fraud_fraction": 1.0,
+    "dominant_true_ring": "R006",
+    "note": "ground truth exists only because the data is synthetic; not available in production"
+  }
+}

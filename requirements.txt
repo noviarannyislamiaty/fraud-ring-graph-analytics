@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+scipy
+networkx>=3.1
+matplotlib
+fastapi
+httpx
+pydantic
+Pillow
+pytest

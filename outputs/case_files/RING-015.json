@@ -1,0 +1,132 @@
+{
+  "ring_key": "RING-015",
+  "client": "Paloma Pay (fictional)",
+  "community": "C00046",
+  "size": 4,
+  "ring_score": 0.7165,
+  "priority": "HIGH",
+  "why_flagged": [
+    "4/4 members: 3+ linked accounts opened within 7 days",
+    "2/4 members: phone number used by another account",
+    "2/4 members: dormant 30+ days then 70%+ of outflow in 48 hours",
+    "shared identifiers inside the ring: address x1, phone x1",
+    "8 transfers between members totalling 1,604.36",
+    "all members opened within 5.5 days"
+  ],
+  "rule_hits": {
+    "SIGNUP_BURST": 4,
+    "SHARED_PHONE": 2,
+    "BUST_OUT": 2
+  },
+  "top_feature_deviations": [
+    {
+      "feature": "nbr_signup_within_7d",
+      "ring_median": 3.0,
+      "population_median": 0.0,
+      "robust_z": 3.04
+    },
+    {
+      "feature": "max_gap_days",
+      "ring_median": 98.844,
+      "population_median": 33.468,
+      "robust_z": 2.38
+    },
+    {
+      "feature": "triangles",
+      "ring_median": 3.0,
+      "population_median": 0.0,
+      "robust_z": 1.5
+    },
+    {
+      "feature": "amt_out",
+      "ring_median": 466.03,
+      "population_median": 137.69,
+      "robust_z": 1.49
+    }
+  ],
+  "shared_identifiers": [
+    {
+      "id_type": "address",
+      "value_masked": "add_***19cd",
+      "n_accounts": 4,
+      "accounts": [
+        "A03209",
+        "A03210",
+        "A03211",
+        "A03212"
+      ]
+    },
+    {
+      "id_type": "phone",
+      "value_masked": "pho_***0fe9",
+      "n_accounts": 2,
+      "accounts": [
+        "A03209",
+        "A03210"
+      ]
+    }
+  ],
+  "internal_transfers": {
+    "count": 8,
+    "total_amount": 1604.36,
+    "first_ts": "2026-09-17 05:20:07.017581470",
+    "last_ts": "2026-09-18 23:55:40.094802180"
+  },
+  "cycles": [],
+  "signup_spread_days": 5.49,
+  "members": [
+    {
+      "account_id": "A03211",
+      "hybrid_score": 0.7392,
+      "model_score": 0.9987,
+      "rule_score": 0.35,
+      "split": "train",
+      "signup_date": "2026-03-15",
+      "rules_fired": [
+        "SIGNUP_BURST",
+        "BUST_OUT"
+      ]
+    },
+    {
+      "account_id": "A03212",
+      "hybrid_score": 0.7301,
+      "model_score": 0.9836,
+      "rule_score": 0.35,
+      "split": "train",
+      "signup_date": "2026-03-20",
+      "rules_fired": [
+        "SIGNUP_BURST",
+        "BUST_OUT"
+      ]
+    },
+    {
+      "account_id": "A03210",
+      "hybrid_score": 0.699,
+      "model_score": 0.9983,
+      "rule_score": 0.25,
+      "split": "train",
+      "signup_date": "2026-03-20",
+      "rules_fired": [
+        "SIGNUP_BURST",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03209",
+      "hybrid_score": 0.6978,
+      "model_score": 0.9963,
+      "rule_score": 0.25,
+      "split": "train",
+      "signup_date": "2026-03-20",
+      "rules_fired": [
+        "SIGNUP_BURST",
+        "SHARED_PHONE"
+      ]
+    }
+  ],
+  "demo_ground_truth": {
+    "fraud_fraction": 1.0,
+    "dominant_true_ring": "R037",
+    "note": "ground truth exists only because the data is synthetic; not available in production"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "health": {
+    "status": "ok",
+    "accounts": 3257,
+    "flagged_rings": 41
+  },
+  "flagged_account": {
+    "account_id": "A03075",
+    "hops": 1,
+    "account_score": 0.9074,
+    "neighbourhood_risk": 0.8767,
+    "combined_risk": 0.9074,
+    "threshold": 0.2295,
+    "decision": "REVIEW",
+    "reasons": [
+      "SHARED_DEVICE: device ID shared with 2+ other accounts",
+      "MULTI_ID_OVERLAP: shares 2+ identifier types with 2+ accounts",
+      "SIGNUP_BURST: 3+ linked accounts opened within 7 days",
+      "SHARED_CARD: card fingerprint used by another account",
+      "RAPID_PASS_THROUGH: forwards most inflows within 6 hours (mule pattern)"
+    ],
+    "community": "C00070",
+    "ring": {
+      "ring_key": "RING-001",
+      "ring_score": 0.8693,
+      "flagged": true,
+      "size": 9
+    },
+    "neighbourhood_size": 12,
+    "neighbours": [
+      {
+        "account_id": "A03070",
+        "score": 0.8774,
+        "suspicious": true
+      },
+      {
+        "account_id": "A03077",
+        "score": 0.8767,
+        "suspicious": true
+      },
+      {
+        "account_id": "A03076",
+        "score": 0.8759,
+        "suspicious": true
+      },
+      {
+        "account_id": "A03074",
+        "score": 0.8757,
+        "suspicious": true
+      },
+      {
+        "account_id": "A03071",
+        "score": 0.8756,
+        "suspicious": true
+      },
+      {
+        "account_id": "A03073",
+        "score": 0.8742,
+        "suspicious": true
+      },
+      {
+        "account_id": "A03072",
+        "score": 0.8307,
+        "suspicious": true
+      },
+      {
+        "account_id": "A03069",
+        "score": 0.8303,
+        "suspicious": true
+      },
+      {
+        "account_id": "A00863",
+        "score": 0.0603,
+        "suspicious": false
+      },
+      {
+        "account_id": "A02073",
+        "score": 0.0002,
+        "suspicious": false
+      },
+      {
+        "account_id": "A02751",
+        "score": 0.0001,
+        "suspicious": false
+      },
+      {
+        "account_id": "A00106",
+        "score": 0.0,
+        "suspicious": false
+      }
+    ]
+  },
+  "low_risk_account": {
+    "account_id": "A02143",
+    "hops": 1,
+    "account_score": 0.0,
+    "neighbourhood_risk": 0.0249,
+    "combined_risk": 0.0125,
+    "threshold": 0.2295,
+    "decision": "PASS",
+    "reasons": [],
+    "community": "C00008",
+    "ring": null,
+    "neighbourhood_size": 6,
+    "neighbours": [
+      {
+        "account_id": "A01123",
+        "score": 0.0605,
+        "suspicious": false
+      },
+      {
+        "account_id": "A02406",
+        "score": 0.0086,
+        "suspicious": false
+      },
+      {
+        "account_id": "A01267",
+        "score": 0.0058,
+        "suspicious": false
+      },
+      {
+        "account_id": "A00965",
+        "score": 0.0005,
+        "suspicious": false
+      },
+      {
+        "account_id": "A02189",
+        "score": 0.0002,
+        "suspicious": false
+      },
+      {
+        "account_id": "A02627",
+        "score": 0.0,
+        "suspicious": false
+      }
+    ]
+  }
+}

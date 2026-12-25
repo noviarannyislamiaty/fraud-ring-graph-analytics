@@ -1,0 +1,177 @@
+{
+  "ring_key": "RING-008",
+  "client": "Paloma Pay (fictional)",
+  "community": "C00049",
+  "size": 4,
+  "ring_score": 0.8331,
+  "priority": "HIGH",
+  "why_flagged": [
+    "4/4 members: device ID shared with 2+ other accounts",
+    "4/4 members: shares 2+ identifier types with 2+ accounts",
+    "4/4 members: 3+ linked accounts opened within 7 days",
+    "3/4 members: phone number used by another account",
+    "2/4 members: card fingerprint used by another account",
+    "shared identifiers inside the ring: address x1, card x1, device x1, ip x1, phone x1",
+    "6 transfers between members totalling 352.09",
+    "all members opened within 2.8 days"
+  ],
+  "rule_hits": {
+    "SHARED_DEVICE": 4,
+    "MULTI_ID_OVERLAP": 4,
+    "SIGNUP_BURST": 4,
+    "SHARED_PHONE": 3,
+    "SHARED_CARD": 2
+  },
+  "top_feature_deviations": [
+    {
+      "feature": "share_device",
+      "ring_median": 3.0,
+      "population_median": 0.0,
+      "robust_z": 3.54
+    },
+    {
+      "feature": "nbr_signup_within_7d",
+      "ring_median": 3.0,
+      "population_median": 0.0,
+      "robust_z": 3.04
+    },
+    {
+      "feature": "pagerank",
+      "ring_median": 1.806,
+      "population_median": 0.316,
+      "robust_z": 2.64
+    },
+    {
+      "feature": "multi_type_neighbors",
+      "ring_median": 3.0,
+      "population_median": 0.0,
+      "robust_z": 1.5
+    }
+  ],
+  "shared_identifiers": [
+    {
+      "id_type": "address",
+      "value_masked": "add_***73c5",
+      "n_accounts": 4,
+      "accounts": [
+        "A03034",
+        "A03035",
+        "A03036",
+        "A03037"
+      ]
+    },
+    {
+      "id_type": "device",
+      "value_masked": "dev_***5980",
+      "n_accounts": 4,
+      "accounts": [
+        "A03034",
+        "A03035",
+        "A03036",
+        "A03037"
+      ]
+    },
+    {
+      "id_type": "ip",
+      "value_masked": "ip_0***a56a",
+      "n_accounts": 4,
+      "accounts": [
+        "A03034",
+        "A03035",
+        "A03036",
+        "A03037"
+      ]
+    },
+    {
+      "id_type": "phone",
+      "value_masked": "pho_***0149",
+      "n_accounts": 3,
+      "accounts": [
+        "A03034",
+        "A03036",
+        "A03037"
+      ]
+    },
+    {
+      "id_type": "card",
+      "value_masked": "car_***f507",
+      "n_accounts": 2,
+      "accounts": [
+        "A03035",
+        "A03037"
+      ]
+    }
+  ],
+  "internal_transfers": {
+    "count": 6,
+    "total_amount": 352.09,
+    "first_ts": "2026-08-02 18:45:42.422281708",
+    "last_ts": "2026-09-03 22:21:13.733211387"
+  },
+  "cycles": [],
+  "signup_spread_days": 2.83,
+  "members": [
+    {
+      "account_id": "A03037",
+      "hybrid_score": 0.875,
+      "model_score": 0.9916,
+      "rule_score": 0.7,
+      "split": "train",
+      "signup_date": "2026-07-28",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03034",
+      "hybrid_score": 0.8352,
+      "model_score": 0.992,
+      "rule_score": 0.6,
+      "split": "train",
+      "signup_date": "2026-07-29",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03036",
+      "hybrid_score": 0.8332,
+      "model_score": 0.9886,
+      "rule_score": 0.6,
+      "split": "train",
+      "signup_date": "2026-07-30",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_PHONE"
+      ]
+    },
+    {
+      "account_id": "A03035",
+      "hybrid_score": 0.789,
+      "model_score": 0.9151,
+      "rule_score": 0.6,
+      "split": "train",
+      "signup_date": "2026-07-28",
+      "rules_fired": [
+        "SHARED_DEVICE",
+        "MULTI_ID_OVERLAP",
+        "SIGNUP_BURST",
+        "SHARED_CARD"
+      ]
+    }
+  ],
+  "demo_ground_truth": {
+    "fraud_fraction": 1.0,
+    "dominant_true_ring": "R007",
+    "note": "ground truth exists only because the data is synthetic; not available in production"
+  }
+}
